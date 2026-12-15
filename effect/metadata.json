@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "KWin/Effect",
+  "KPlugin": {
+    "Id": "explodemywindows",
+    "Name": "Explode my windows!",
+    "Description": "Close an application with a pixel blast, a plane or a cartoon cannon",
+    "Category": "Window Management",
+    "EnabledByDefault": false,
+    "License": "MIT",
+    "Version": "1.0.1"
+  },
+  "X-Plasma-API": "declarativescript"
+}
